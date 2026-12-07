@@ -130,7 +130,7 @@ class MainActivity : Activity() {
         search = EditText(this).apply {
             hint = "搜索已安装应用"
             textSize = 15f
-            singleLine = true
+            setSingleLine(true)
             setTextColor(ink)
             setPadding(dp(14), 0, dp(14), 0)
             background = rounded(Color.WHITE, 16)
