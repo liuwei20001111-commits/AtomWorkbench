@@ -160,7 +160,7 @@ class MainActivity : Activity() {
 
         val cards = LinearLayout(this).apply {
             orientation =
-                if (layoutMode == "上下分屏") {
+                if (this@MainActivity.layoutMode == "上下分屏") {
                     LinearLayout.VERTICAL
                 } else {
                     LinearLayout.HORIZONTAL
